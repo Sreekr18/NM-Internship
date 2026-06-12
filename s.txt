@@ -1,0 +1,17 @@
+react - internship 15 days
+
+
+react - library , angular - framework
+
+dom - document object module
+
+writing as building blocks(components) like scratch and reusing it
+updating ui in working using react, dynamic
+react is like js
+
+feeds 
+
+components:
+eg- navigation bar, things we see 
+
+
